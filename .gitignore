@@ -1,0 +1,22 @@
+# Maven build folder
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build output
+out/
+
+# Environment variables
+.env
+
+# Optional
+application-local.properties
